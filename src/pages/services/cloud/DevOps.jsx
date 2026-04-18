@@ -34,7 +34,6 @@ const technologies = [
 const DevOps = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -52,7 +51,8 @@ const DevOps = () => {
             DevOps Services
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Accelerate development and deployment with modern DevOps practices and automation.
+            Accelerate development and deployment with modern DevOps practices
+            and automation.
           </p>
         </motion.div>
       </section>
@@ -60,7 +60,6 @@ const DevOps = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -71,11 +70,17 @@ const DevOps = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-              Modern DevOps solutions focus on bridging the gap between development and operations through automation, unified platforms, and a "shift-left" approach to security and quality. By integrating these tools into a seamless pipeline, organizations can achieve faster release cycles and more reliable infrastructure.
+              Modern DevOps solutions focus on bridging the gap between
+              development and operations through automation, unified platforms,
+              and a "shift-left" approach to security and quality. By
+              integrating these tools into a seamless pipeline, organizations
+              can achieve faster release cycles and more reliable
+              infrastructure.
             </p>
 
             <p className="text-gray-400">
-              From CI/CD pipelines to cloud automation — we deliver end-to-end DevOps solutions.
+              From CI/CD pipelines to cloud automation — we deliver end-to-end
+              DevOps solutions.
             </p>
           </motion.div>
 
@@ -93,7 +98,6 @@ const DevOps = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             alt="Why DevOps"
@@ -131,14 +135,37 @@ const DevOps = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Planning", icon: <FaCogs />, desc: "Define DevOps strategy." },
-            { title: "CI/CD Setup", icon: <FaServer />, desc: "Automate build & deployment." },
-            { title: "Deployment", icon: <FaRocket />, desc: "Deploy applications faster." },
-            { title: "Monitoring", icon: <FaSyncAlt />, desc: "Track system performance." },
-            { title: "Security", icon: <FaLock />, desc: "Implement DevSecOps practices." },
-            { title: "Optimization", icon: <FaDatabase />, desc: "Improve system efficiency." },
+            {
+              title: "Planning",
+              icon: <FaCogs />,
+              desc: "Define DevOps strategy.",
+            },
+            {
+              title: "CI/CD Setup",
+              icon: <FaServer />,
+              desc: "Automate build & deployment.",
+            },
+            {
+              title: "Deployment",
+              icon: <FaRocket />,
+              desc: "Deploy applications faster.",
+            },
+            {
+              title: "Monitoring",
+              icon: <FaSyncAlt />,
+              desc: "Track system performance.",
+            },
+            {
+              title: "Security",
+              icon: <FaLock />,
+              desc: "Implement DevSecOps practices.",
+            },
+            {
+              title: "Optimization",
+              icon: <FaDatabase />,
+              desc: "Improve system efficiency.",
+            },
           ].map((item, i) => (
             <motion.div
               key={i}
@@ -153,13 +180,9 @@ const DevOps = () => {
                 {item.icon}
               </div>
 
-              <h3 className="text-white font-semibold mb-2">
-                {item.title}
-              </h3>
+              <h3 className="text-white font-semibold mb-2">{item.title}</h3>
 
-              <p className="text-gray-400 text-sm">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm">{item.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -168,14 +191,9 @@ const DevOps = () => {
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
-            <h4 className="text-blue-400 uppercase mb-3">
-              Technologies
-            </h4>
-            <h2 className="text-3xl md:text-4xl font-bold">
-              DevOps Stack
-            </h2>
+            <h4 className="text-blue-400 uppercase mb-3">Technologies</h4>
+            <h2 className="text-3xl md:text-4xl font-bold">DevOps Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -185,9 +203,7 @@ const DevOps = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -198,40 +214,63 @@ const DevOps = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             DevOps Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "CI/CD Pipelines", img: cicdImg, desc: "A CI/CD pipeline in DevOps is an automated workflow that streamlines software delivery by automatically building, testing, and deploying code changes. It reduces human error and speeds up releases through Continuous Integration (frequent code merging/testing) and Continuous Deployment/Delivery (automatic release to production or staging)." },
-              { title: "Infrastructure Automation", img: automationImg, desc: "Infrastructure automation in DevOps uses code and tools (e.g., Terraform, Ansible) to automatically provision, configure, and manage IT systems, replacing manual, error-prone processes. It accelerates deployment speeds, ensures consistent environments, and supports scalability, enabling teams to treat infrastructure as code (IaC) for improved reliability and faster CI/CD pipelines." },
-              { title: "Monitoring & Logging", img: monitoringImg, desc: "DevOps monitoring and logging provide continuous visibility into application performance and infrastructure health, enabling proactive issue resolution and faster troubleshooting. Monitoring tracks real-time metrics (CPU, latency, error rates), while logging records detailed, time-stamped system events. Together, they ensure reliability across the entire SDLC." },
-              { title: "DevSecOps", img: securityImg, desc: "DevOps streamlines software delivery by bridging development and operations, prioritizing speed and automation. DevSecOps integrates security directly into this CI/CD pipeline shifting left, making security a shared responsibility from planning to production. While DevOps speeds up delivery, DevSecOps ensures that speed is balanced with security, reducing vulnerabilities and costs.." },
-              { title: "Containerization", img: containerImg, desc: "Containerization is a core technology in DevOps that packages an application and its dependencies into a single, consistent unit called a container. This approach eliminates environment inconsistencies, accelerates the entire software development lifecycle (SDLC), and enables key DevOps practices like continuous integration (CI) and continuous delivery (CD)." },
-              { title: "Support & Maintenance", img: supportImg, desc: "DevOps Support & Maintenance ensures stable, secure, and high-performing IT infrastructure through 24/7 monitoring, CI/CD pipeline management, and incident response. It includes cloud infrastructure management (AWS, Azure, GCP), automation, and proactive troubleshooting to reduce downtime, often using tools like Kubernetes, Docker, Terraform, and Prometheus." },
+              {
+                title: "CI/CD Pipelines",
+                img: cicdImg,
+                desc: "A CI/CD pipeline in DevOps is an automated workflow that streamlines software delivery by automatically building, testing, and deploying code changes. It reduces human error and speeds up releases through Continuous Integration (frequent code merging/testing) and Continuous Deployment/Delivery (automatic release to production or staging).",
+              },
+              {
+                title: "Infrastructure Automation",
+                img: automationImg,
+                desc: "Infrastructure automation in DevOps uses code and tools (e.g., Terraform, Ansible) to automatically provision, configure, and manage IT systems, replacing manual, error-prone processes. It accelerates deployment speeds, ensures consistent environments, and supports scalability, enabling teams to treat infrastructure as code (IaC) for improved reliability and faster CI/CD pipelines.",
+              },
+              {
+                title: "Monitoring & Logging",
+                img: monitoringImg,
+                desc: "DevOps monitoring and logging provide continuous visibility into application performance and infrastructure health, enabling proactive issue resolution and faster troubleshooting. Monitoring tracks real-time metrics (CPU, latency, error rates), while logging records detailed, time-stamped system events. Together, they ensure reliability across the entire SDLC.",
+              },
+              {
+                title: "DevSecOps",
+                img: securityImg,
+                desc: "DevOps streamlines software delivery by bridging development and operations, prioritizing speed and automation. DevSecOps integrates security directly into this CI/CD pipeline shifting left, making security a shared responsibility from planning to production. While DevOps speeds up delivery, DevSecOps ensures that speed is balanced with security, reducing vulnerabilities and costs..",
+              },
+              {
+                title: "Containerization",
+                img: containerImg,
+                desc: "Containerization is a core technology in DevOps that packages an application and its dependencies into a single, consistent unit called a container. This approach eliminates environment inconsistencies, accelerates the entire software development lifecycle (SDLC), and enables key DevOps practices like continuous integration (CI) and continuous delivery (CD).",
+              },
+              {
+                title: "Support & Maintenance",
+                img: supportImg,
+                desc: "DevOps Support & Maintenance ensures stable, secure, and high-performing IT infrastructure through 24/7 monitoring, CI/CD pipeline management, and incident response. It includes cloud infrastructure management (AWS, Azure, GCP), automation, and proactive troubleshooting to reduce downtime, often using tools like Kubernetes, Docker, Terraform, and Prometheus.",
+              },
             ].map((item, i) => (
               <motion.div
                 key={i}
                 whileHover={{ y: -10 }}
                 className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden"
               >
-                <img src={item.img} alt={item.title} className="w-full h-52 object-cover" />
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="w-full h-52 object-cover"
+                />
 
                 <div className="p-5">
                   <h3 className="text-white font-semibold mb-2">
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
@@ -247,7 +286,8 @@ const DevOps = () => {
           </h2>
 
           <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-            Let’s automate your development and deployment process for faster growth.
+            Let’s automate your development and deployment process for faster
+            growth.
           </p>
 
           <Link
@@ -258,7 +298,6 @@ const DevOps = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };

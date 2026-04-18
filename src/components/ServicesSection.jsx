@@ -1,5 +1,3 @@
-
-
 import { Link } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -43,7 +41,6 @@ const ServicesSection = () => {
   return (
     <section className="py-20 bg-gray-900">
       <div className="max-w-7xl mx-auto px-6">
-
         {/* Heading */}
         <div className="mb-14">
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
@@ -73,9 +70,7 @@ const ServicesSection = () => {
         >
           {services.map((service, index) => (
             <SwiperSlide key={index}>
-
               <div className="w-full">
-
                 {/* Image Card */}
                 <div className="overflow-hidden group rounded-md shadow-md">
                   <img
@@ -89,9 +84,7 @@ const ServicesSection = () => {
                 <h3 className="mt-3 text-1.5xl font-semibold text-white">
                   {service.title}
                 </h3>
-
               </div>
-
             </SwiperSlide>
           ))}
         </Swiper>
@@ -105,7 +98,6 @@ const ServicesSection = () => {
             View All Services
           </Link>
         </div>
-
       </div>
     </section>
   );

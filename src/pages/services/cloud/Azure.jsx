@@ -35,7 +35,6 @@ const technologies = [
 const Azure = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -53,7 +52,8 @@ const Azure = () => {
             Azure Cloud Services
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Build, deploy and scale applications with powerful Microsoft Azure cloud solutions.
+            Build, deploy and scale applications with powerful Microsoft Azure
+            cloud solutions.
           </p>
         </motion.div>
       </section>
@@ -61,7 +61,6 @@ const Azure = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -72,11 +71,18 @@ const Azure = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-             Azure cloud expertise involves proficiency in designing, deploying, and managing services on Microsoft Azure, covering compute, networking, storage, and security. Key skills include Azure Administration (AZ-104), Architecting (AZ-305), and DevOps practices. It requires expertise in Azure Active Directory, Kubernetes, serverless computing, and infrastructure as code (ARM/Bicep).
+              Azure cloud expertise involves proficiency in designing,
+              deploying, and managing services on Microsoft Azure, covering
+              compute, networking, storage, and security. Key skills include
+              Azure Administration (AZ-104), Architecting (AZ-305), and DevOps
+              practices. It requires expertise in Azure Active Directory,
+              Kubernetes, serverless computing, and infrastructure as code
+              (ARM/Bicep).
             </p>
 
             <p className="text-gray-400">
-              From infrastructure setup to deployment and management — we handle everything.
+              From infrastructure setup to deployment and management — we handle
+              everything.
             </p>
           </motion.div>
 
@@ -94,7 +100,6 @@ const Azure = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             alt="Why Azure"
@@ -132,14 +137,37 @@ const Azure = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Consultation", icon: <FaCloud />, desc: "Understand your cloud requirements." },
-            { title: "Architecture Design", icon: <FaServer />, desc: "Design scalable Azure infrastructure." },
-            { title: "Deployment", icon: <FaRocket />, desc: "Deploy applications on Azure." },
-            { title: "Security Setup", icon: <FaLock />, desc: "Ensure data safety and compliance." },
-            { title: "Monitoring", icon: <FaSyncAlt />, desc: "Optimize performance and uptime." },
-            { title: "Maintenance", icon: <FaDatabase />, desc: "Ongoing support and updates." },
+            {
+              title: "Consultation",
+              icon: <FaCloud />,
+              desc: "Understand your cloud requirements.",
+            },
+            {
+              title: "Architecture Design",
+              icon: <FaServer />,
+              desc: "Design scalable Azure infrastructure.",
+            },
+            {
+              title: "Deployment",
+              icon: <FaRocket />,
+              desc: "Deploy applications on Azure.",
+            },
+            {
+              title: "Security Setup",
+              icon: <FaLock />,
+              desc: "Ensure data safety and compliance.",
+            },
+            {
+              title: "Monitoring",
+              icon: <FaSyncAlt />,
+              desc: "Optimize performance and uptime.",
+            },
+            {
+              title: "Maintenance",
+              icon: <FaDatabase />,
+              desc: "Ongoing support and updates.",
+            },
           ].map((item, i) => (
             <motion.div
               key={i}
@@ -154,13 +182,9 @@ const Azure = () => {
                 {item.icon}
               </div>
 
-              <h3 className="text-white font-semibold mb-2">
-                {item.title}
-              </h3>
+              <h3 className="text-white font-semibold mb-2">{item.title}</h3>
 
-              <p className="text-gray-400 text-sm">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm">{item.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -169,14 +193,9 @@ const Azure = () => {
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
-            <h4 className="text-blue-400 uppercase mb-3">
-              Technologies
-            </h4>
-            <h2 className="text-3xl md:text-4xl font-bold">
-              Azure Stack
-            </h2>
+            <h4 className="text-blue-400 uppercase mb-3">Technologies</h4>
+            <h2 className="text-3xl md:text-4xl font-bold">Azure Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -186,9 +205,7 @@ const Azure = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -199,40 +216,63 @@ const Azure = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             Azure Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "Cloud Infrastructure", img: cloudImg, desc: "Microsoft Azure is a comprehensive, global cloud platform offering over 200 services across IaaS, PaaS, and SaaS, designed for building, deploying, and managing applications." },
-              { title: "Cloud Migration", img: migrationImg, desc: "Azure cloud migration involves moving data, applications, and IT workloads from on-premises or other clouds to Microsoft Azure to enhance security, scalability, and cost efficiency." },
-              { title: "Security & Compliance", img: securityImg, desc: "Microsoft Azure provides a comprehensive security and compliance framework designed to protect data and meet rigorous regulatory requirements through a defense-in-depth approach." },
-              { title: "DevOps Solutions", img: devopsImg, desc: "Azure Cloud DevOps solutions are centered around Azure DevOps, a comprehensive suite of cloud-based services that manage the entire software development lifecycle (SDLC). It provides integrated tools for planning, developing, testing, and delivering software to any platform."},
-              { title: "Database Services", img: databaseImg, desc: "Azure offers a comprehensive suite of fully managed database services tailored for relational, NoSQL, and in-memory data needs. These services handle routine tasks like patching, backups, and scaling, allowing you to focus on application development rather than infrastructure management." },
-              { title: "Support & Maintenance", img: maintenanceImg, desc: "Microsoft Azure provides support and maintenance through a combination of structured support plans for technical issues and automated platform maintenance tools to ensure infrastructure reliability." },
+              {
+                title: "Cloud Infrastructure",
+                img: cloudImg,
+                desc: "Microsoft Azure is a comprehensive, global cloud platform offering over 200 services across IaaS, PaaS, and SaaS, designed for building, deploying, and managing applications.",
+              },
+              {
+                title: "Cloud Migration",
+                img: migrationImg,
+                desc: "Azure cloud migration involves moving data, applications, and IT workloads from on-premises or other clouds to Microsoft Azure to enhance security, scalability, and cost efficiency.",
+              },
+              {
+                title: "Security & Compliance",
+                img: securityImg,
+                desc: "Microsoft Azure provides a comprehensive security and compliance framework designed to protect data and meet rigorous regulatory requirements through a defense-in-depth approach.",
+              },
+              {
+                title: "DevOps Solutions",
+                img: devopsImg,
+                desc: "Azure Cloud DevOps solutions are centered around Azure DevOps, a comprehensive suite of cloud-based services that manage the entire software development lifecycle (SDLC). It provides integrated tools for planning, developing, testing, and delivering software to any platform.",
+              },
+              {
+                title: "Database Services",
+                img: databaseImg,
+                desc: "Azure offers a comprehensive suite of fully managed database services tailored for relational, NoSQL, and in-memory data needs. These services handle routine tasks like patching, backups, and scaling, allowing you to focus on application development rather than infrastructure management.",
+              },
+              {
+                title: "Support & Maintenance",
+                img: maintenanceImg,
+                desc: "Microsoft Azure provides support and maintenance through a combination of structured support plans for technical issues and automated platform maintenance tools to ensure infrastructure reliability.",
+              },
             ].map((item, i) => (
               <motion.div
                 key={i}
                 whileHover={{ y: -10 }}
                 className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden"
               >
-                <img src={item.img} alt={item.title} className="w-full h-52 object-cover" />
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="w-full h-52 object-cover"
+                />
 
                 <div className="p-5">
                   <h3 className="text-white font-semibold mb-2">
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
@@ -259,7 +299,6 @@ const Azure = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };

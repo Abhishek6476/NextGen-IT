@@ -62,11 +62,17 @@ const Chatbots = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-              Smart chatbot solutions are advanced software applications that use Artificial Intelligence (AI), Natural Language Processing (NLP), and Machine Learning (ML) to simulate human-like conversations. Unlike traditional bots that follow rigid scripts, smart chatbots understand context, learn from interactions, and provide personalized responses in real-time.
+              Smart chatbot solutions are advanced software applications that
+              use Artificial Intelligence (AI), Natural Language Processing
+              (NLP), and Machine Learning (ML) to simulate human-like
+              conversations. Unlike traditional bots that follow rigid scripts,
+              smart chatbots understand context, learn from interactions, and
+              provide personalized responses in real-time.
             </p>
 
             <p className="text-gray-400">
-              We provide chatbot solutions for websites, WhatsApp, and social media platforms.
+              We provide chatbot solutions for websites, WhatsApp, and social
+              media platforms.
             </p>
           </motion.div>
 

@@ -4,7 +4,7 @@ import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaAws } from "react-icons/fa";
 import {
   SiMongodb,
   SiJavascript,
-  SiTailwindcss,
+  SiTailwindcss, 
   SiFirebase,
   SiExpress,
 } from "react-icons/si";
@@ -34,7 +34,7 @@ const Technologies = () => {
           className="text-center mb-14"
         >
           <h4 className="text-blue-400 uppercase tracking-[0.4em] font-bold text-lg mb-4">
-            Technologies
+            Technologies 
           </h4>
 
           <h2 className="text-3xl md:text-5xl font-bold font-black leading-tight">

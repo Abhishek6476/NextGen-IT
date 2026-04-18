@@ -17,8 +17,9 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
-        <div className="max-w-xl"> {/* 🔥 width reduce */}
-
+        <div className="max-w-xl">
+          {" "}
+          {/* 🔥 width reduce */}
           {/* Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 50 }}
@@ -27,11 +28,8 @@ const Hero = () => {
             className="text-3xl md:text-5xl font-bold text-white leading-snug mb-4"
           >
             Transforming Ideas Into{" "}
-            <span className="text-blue-400">
-              Digital Solutions
-            </span>
+            <span className="text-blue-400">Digital Solutions</span>
           </motion.h1>
-
           {/* Description */}
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -39,10 +37,9 @@ const Hero = () => {
             transition={{ delay: 0.2 }}
             className="text-gray-300 text-base mb-6 leading-relaxed"
           >
-            We build scalable software, modern websites, and smart IT
-            solutions to help your business grow faster.
+            We build scalable software, modern websites, and smart IT solutions
+            to help your business grow faster.
           </motion.p>
-
           {/* Buttons */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -64,7 +61,6 @@ const Hero = () => {
               Our Services
             </Link>
           </motion.div>
-
         </div>
       </div>
     </section>

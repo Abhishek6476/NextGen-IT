@@ -37,7 +37,6 @@ const technologies = [
 const CustomSoftware = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -63,7 +62,6 @@ const CustomSoftware = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -73,11 +71,17 @@ const CustomSoftware = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-              Custom software solutions are applications specifically designed and developed to address the unique requirements of a particular organization, as opposed to off-the-shelf software which serves a broad audience. These tailored solutions align with specific business workflows, strategic goals, and user needs to provide a competitive edge. 
+              Custom software solutions are applications specifically designed
+              and developed to address the unique requirements of a particular
+              organization, as opposed to off-the-shelf software which serves a
+              broad audience. These tailored solutions align with specific
+              business workflows, strategic goals, and user needs to provide a
+              competitive edge.
             </p>
 
             <p className="text-gray-400">
-              From startups to enterprises, we deliver reliable and secure solutions.
+              From startups to enterprises, we deliver reliable and secure
+              solutions.
             </p>
           </motion.div>
 
@@ -94,7 +98,6 @@ const CustomSoftware = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             alt="Why Choose Us"
@@ -103,7 +106,10 @@ const CustomSoftware = () => {
             whileInView={{ opacity: 1, x: 0 }}
           />
 
-          <motion.div initial={{ opacity: 0, x: 60 }} whileInView={{ opacity: 1, x: 0 }}>
+          <motion.div
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+          >
             <h2 className="text-3xl font-bold text-white mb-4">
               Why Choose Us?
             </h2>
@@ -127,14 +133,37 @@ const CustomSoftware = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Requirement Analysis", icon: <FaSearch />, desc: "Understanding your business needs." },
-            { title: "UI/UX Design", icon: <FaPaintBrush />, desc: "Designing user-friendly interfaces." },
-            { title: "Development", icon: <FaCode />, desc: "Building powerful custom solutions." },
-            { title: "Testing", icon: <FaBug />, desc: "Ensuring bug-free performance." },
-            { title: "Integration", icon: <FaPlug />, desc: "Connecting systems and APIs." },
-            { title: "Deployment", icon: <FaRocket />, desc: "Launching your software smoothly." },
+            {
+              title: "Requirement Analysis",
+              icon: <FaSearch />,
+              desc: "Understanding your business needs.",
+            },
+            {
+              title: "UI/UX Design",
+              icon: <FaPaintBrush />,
+              desc: "Designing user-friendly interfaces.",
+            },
+            {
+              title: "Development",
+              icon: <FaCode />,
+              desc: "Building powerful custom solutions.",
+            },
+            {
+              title: "Testing",
+              icon: <FaBug />,
+              desc: "Ensuring bug-free performance.",
+            },
+            {
+              title: "Integration",
+              icon: <FaPlug />,
+              desc: "Connecting systems and APIs.",
+            },
+            {
+              title: "Deployment",
+              icon: <FaRocket />,
+              desc: "Launching your software smoothly.",
+            },
           ].map((item, i) => (
             <motion.div
               key={item.title}
@@ -154,9 +183,7 @@ const CustomSoftware = () => {
                 {item.title}
               </h3>
 
-              <p className="text-gray-400 text-sm relative z-10">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm relative z-10">{item.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -165,15 +192,12 @@ const CustomSoftware = () => {
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
             <h4 className="text-blue-400 uppercase tracking-widest mb-3">
               Technologies
             </h4>
 
-            <h2 className="text-3xl md:text-4xl font-bold">
-              Our Tech Stack
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Our Tech Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
@@ -185,9 +209,7 @@ const CustomSoftware = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -198,20 +220,42 @@ const CustomSoftware = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             Custom Software Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "Enterprise Software", img: enterpriseImg, desc: "Enterprise software (enterprise application software) is designed to meet the complex, large-scale needs of organizations rather than individual users. These tools optimize operations, enhance productivity, and enable collaboration across departments through centralized data." },
-              { title: "CRM Systems", img: crmImg, desc: "CRM (Customer Relationship Management) systems are software tools that centralize customer data, tracking interactions across sales, marketing, and support to improve business relationships and productivity." },
-              { title: "Web Applications", img: webAppImg, desc: "A web application (web app) is interactive software stored on a remote server and accessed over the internet through a web browser. Unlike static websites, web apps offer personalized, dynamic functionality—such as Gmail, Facebook, or online banking—without requiring installation. They are platform-independent and run on any browser. " },
-              { title: "API Development", img: apiImg, desc: "API development is the process of creating, publishing, and managing Application Programming Interfaces (APIs) that allow different software applications to communicate and exchange data securely." },
-              { title: "UI/UX Design", img: uiuxImg, desc: "UI/UX design focuses on creating intuitive, visually appealing digital products, where UX (User Experience) ensures the product is functional and user-friendly, and UI (User Interface) handles the aesthetic look, feel, and interactivity. Together, they improve user satisfaction by designing seamless journeys through research, wireframing, and prototyping." },
-              { title: "Maintenance & Support", img: maintenanceImg, desc: "Maintenance and support services ensure IT systems remain operational, secure, and updated, covering tasks from bug fixes to infrastructure monitoring. These services combine preventive maintenance (preventing failures) and reactive support (fixing issues) to optimize performance, enhance security, and extend application lifespans." },
+              {
+                title: "Enterprise Software",
+                img: enterpriseImg,
+                desc: "Enterprise software (enterprise application software) is designed to meet the complex, large-scale needs of organizations rather than individual users. These tools optimize operations, enhance productivity, and enable collaboration across departments through centralized data.",
+              },
+              {
+                title: "CRM Systems",
+                img: crmImg,
+                desc: "CRM (Customer Relationship Management) systems are software tools that centralize customer data, tracking interactions across sales, marketing, and support to improve business relationships and productivity.",
+              },
+              {
+                title: "Web Applications",
+                img: webAppImg,
+                desc: "A web application (web app) is interactive software stored on a remote server and accessed over the internet through a web browser. Unlike static websites, web apps offer personalized, dynamic functionality—such as Gmail, Facebook, or online banking—without requiring installation. They are platform-independent and run on any browser. ",
+              },
+              {
+                title: "API Development",
+                img: apiImg,
+                desc: "API development is the process of creating, publishing, and managing Application Programming Interfaces (APIs) that allow different software applications to communicate and exchange data securely.",
+              },
+              {
+                title: "UI/UX Design",
+                img: uiuxImg,
+                desc: "UI/UX design focuses on creating intuitive, visually appealing digital products, where UX (User Experience) ensures the product is functional and user-friendly, and UI (User Interface) handles the aesthetic look, feel, and interactivity. Together, they improve user satisfaction by designing seamless journeys through research, wireframing, and prototyping.",
+              },
+              {
+                title: "Maintenance & Support",
+                img: maintenanceImg,
+                desc: "Maintenance and support services ensure IT systems remain operational, secure, and updated, covering tasks from bug fixes to infrastructure monitoring. These services combine preventive maintenance (preventing failures) and reactive support (fixing issues) to optimize performance, enhance security, and extend application lifespans.",
+              },
             ].map((item) => (
               <motion.div
                 key={item.title}
@@ -230,13 +274,10 @@ const CustomSoftware = () => {
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
@@ -263,7 +304,6 @@ const CustomSoftware = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };

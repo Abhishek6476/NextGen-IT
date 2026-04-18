@@ -82,7 +82,11 @@ const WebDevelopment = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-              Web development is the process of building, creating, and maintaining websites and web applications that run over the internet. It involves a mix of technical coding, design implementation, and server-side management to ensure a site is functional, secure, and user-friendly.
+              Web development is the process of building, creating, and
+              maintaining websites and web applications that run over the
+              internet. It involves a mix of technical coding, design
+              implementation, and server-side management to ensure a site is
+              functional, secure, and user-friendly.
             </p>
 
             <p className="text-gray-400">

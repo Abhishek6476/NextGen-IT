@@ -67,11 +67,16 @@ const UIUX = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-              UI (User Interface) and UX (User Experience) design are two distinct but closely related disciplines that work together to create digital products. While UI focuses on the visual and interactive elements a user engages with, UX encompasses the overall feeling and efficiency of that entire interaction. 
+              UI (User Interface) and UX (User Experience) design are two
+              distinct but closely related disciplines that work together to
+              create digital products. While UI focuses on the visual and
+              interactive elements a user engages with, UX encompasses the
+              overall feeling and efficiency of that entire interaction.
             </p>
 
             <p className="text-gray-400">
-              Complete design solutions for web apps, mobile apps, and SaaS products.
+              Complete design solutions for web apps, mobile apps, and SaaS
+              products.
             </p>
           </motion.div>
 

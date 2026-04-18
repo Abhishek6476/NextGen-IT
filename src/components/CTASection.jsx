@@ -9,7 +9,7 @@ const CTASection = () => {
   return (
     <section className="py-20 bg-gray-900 text-white relative overflow-hidden">
       
-      {/* 🔥 Background Glow Effect */}
+      {/*  Background Glow Effect */}
       <div className="absolute inset-0">
         <div className="absolute w-72 h-72 bg-blue-600/30 blur-3xl top-10 left-10"></div>
         <div className="absolute w-72 h-72 bg-purple-600/30 blur-3xl bottom-10 right-10"></div>

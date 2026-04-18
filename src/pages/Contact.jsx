@@ -30,7 +30,7 @@ const ContactUs = () => {
 
     setTimeout(() => {
       setLoading(false);
-      setStatus("✅ Your message has been sent successfully!");
+      setStatus(" Your message has been sent successfully!");
       setFormData({ name: "", email: "", phone: "", message: "" });
     }, 1000);
   };

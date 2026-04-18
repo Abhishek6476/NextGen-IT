@@ -28,7 +28,6 @@ const technologies = [
 const RPA = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -54,18 +53,23 @@ const RPA = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
-          <motion.div initial={{ opacity: 0, x: -60 }} whileInView={{ opacity: 1, x: 0 }}>
+          <motion.div
+            initial={{ opacity: 0, x: -60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+          >
             <h2 className="text-3xl font-bold text-white mb-4">
               Smart Automation Solutions
             </h2>
 
             <p className="text-gray-300 mb-4">
-             Smart automation solutions refer to integrated systems that use technology—such as Artificial Intelligence (AI), sensors, and IoT devices—to control and streamline processes in homes, industries, or businesses [10, 12]. 
+              Smart automation solutions refer to integrated systems that use
+              technology—such as Artificial Intelligence (AI), sensors, and IoT
+              devices—to control and streamline processes in homes, industries,
+              or businesses [10, 12].
             </p>
 
             <p className="text-gray-400">
-            Ensures fast and error-free operations by eliminating manual work.
+              Ensures fast and error-free operations by eliminating manual work.
             </p>
           </motion.div>
 
@@ -81,7 +85,6 @@ const RPA = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             className="rounded-2xl"
@@ -89,7 +92,10 @@ const RPA = () => {
             whileInView={{ opacity: 1, x: 0 }}
           />
 
-          <motion.div initial={{ opacity: 0, x: 60 }} whileInView={{ opacity: 1, x: 0 }}>
+          <motion.div
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+          >
             <h2 className="text-3xl font-bold text-white mb-4">
               Why Choose RPA?
             </h2>
@@ -113,14 +119,37 @@ const RPA = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Analysis", icon: <FaIcons.FaSearch />, desc: "Identify automation opportunities." },
-            { title: "Planning", icon: <FaIcons.FaClipboardList />, desc: "Design automation workflows." },
-            { title: "Development", icon: <FaIcons.FaCode />, desc: "Build automation bots." },
-            { title: "Testing", icon: <FaIcons.FaBug />, desc: "Ensure smooth execution." },
-            { title: "Deployment", icon: <FaIcons.FaRocket />, desc: "Deploy automation systems." },
-            { title: "Monitoring", icon: <FaIcons.FaChartLine />, desc: "Track performance & optimize." },
+            {
+              title: "Analysis",
+              icon: <FaIcons.FaSearch />,
+              desc: "Identify automation opportunities.",
+            },
+            {
+              title: "Planning",
+              icon: <FaIcons.FaClipboardList />,
+              desc: "Design automation workflows.",
+            },
+            {
+              title: "Development",
+              icon: <FaIcons.FaCode />,
+              desc: "Build automation bots.",
+            },
+            {
+              title: "Testing",
+              icon: <FaIcons.FaBug />,
+              desc: "Ensure smooth execution.",
+            },
+            {
+              title: "Deployment",
+              icon: <FaIcons.FaRocket />,
+              desc: "Deploy automation systems.",
+            },
+            {
+              title: "Monitoring",
+              icon: <FaIcons.FaChartLine />,
+              desc: "Track performance & optimize.",
+            },
           ].map((item, i) => (
             <motion.div
               key={i}
@@ -140,27 +169,21 @@ const RPA = () => {
                 {item.title}
               </h3>
 
-              <p className="text-gray-400 text-sm relative z-10">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm relative z-10">{item.desc}</p>
             </motion.div>
           ))}
-
         </div>
       </section>
 
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
             <h4 className="text-blue-400 uppercase tracking-widest mb-3">
               Technologies
             </h4>
 
-            <h2 className="text-3xl md:text-4xl font-bold">
-              Our Tech Stack
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Our Tech Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
@@ -173,9 +196,7 @@ const RPA = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -186,20 +207,42 @@ const RPA = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             RPA Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "Bot Development", img: botImg, desc: "Bot development involves designing, training, and deploying automated software to interact with users or perform repetitive tasks. It requires defining the bot's purpose (AI chatbot vs. functional bot), choosing a platform (e.g., Telegram, web), and using tools like OpenAI, LangChain, or Microsoft Bot Framework, with a focus on NLU (Natural Language Understanding)." },
-              { title: "Workflow Automation", img: workflowImg, desc: "RPA (Robotic Process Automation) workflow automation uses software robots to automate repetitive, rule-based digital tasks by mimicking human interactions with applications. These bots handle data entry, file processing, and system integration faster and more accurately than humans, typically used in finance, HR, and IT. " },
-              { title: "Data Processing", img: dataImg, desc: "Robotic Process Automation (RPA) data processing uses software robots to automate repetitive, rule-based data tasks like entry, extraction, validation, and migration across systems. It enhances efficiency, accuracy, and speed, reducing operational costs while freeing human resources from mundane tasks." },
-              { title: "System Integration", img: integrationImg, desc: "Robotic Process Automation (RPA) system integration involves using software bots to connect disparate applications, bridging legacy systems and modern platforms through UI automation, APIs, and databases. It streamlines end-to-end workflows by automating repetitive, rule-based tasks like data entry, file handling, and report generation." },
-              { title: "Analytics & Reporting", img: analyticsImg, desc: "RPA Analytics and Reporting tools, such as UiPath Insights and Automation Anywhere Bot Insight, turn robot logs into actionable, visual data. They track performance metrics, ROI, and process efficiency in real-time, allowing businesses to monitor bot efficiency, ensure compliance, and make data-driven decisions on process automation." },
-              { title: "Maintenance & Support", img: supportImg, desc: "RPA Maintenance & Support ensures robotic process automation (RPA) systems run efficiently, safely, and without interruption through continuous monitoring, troubleshooting, and bot adjustments. Services include 24-7 incident management, security updates, and performance tuning to maximize ROI." },
+              {
+                title: "Bot Development",
+                img: botImg,
+                desc: "Bot development involves designing, training, and deploying automated software to interact with users or perform repetitive tasks. It requires defining the bot's purpose (AI chatbot vs. functional bot), choosing a platform (e.g., Telegram, web), and using tools like OpenAI, LangChain, or Microsoft Bot Framework, with a focus on NLU (Natural Language Understanding).",
+              },
+              {
+                title: "Workflow Automation",
+                img: workflowImg,
+                desc: "RPA (Robotic Process Automation) workflow automation uses software robots to automate repetitive, rule-based digital tasks by mimicking human interactions with applications. These bots handle data entry, file processing, and system integration faster and more accurately than humans, typically used in finance, HR, and IT. ",
+              },
+              {
+                title: "Data Processing",
+                img: dataImg,
+                desc: "Robotic Process Automation (RPA) data processing uses software robots to automate repetitive, rule-based data tasks like entry, extraction, validation, and migration across systems. It enhances efficiency, accuracy, and speed, reducing operational costs while freeing human resources from mundane tasks.",
+              },
+              {
+                title: "System Integration",
+                img: integrationImg,
+                desc: "Robotic Process Automation (RPA) system integration involves using software bots to connect disparate applications, bridging legacy systems and modern platforms through UI automation, APIs, and databases. It streamlines end-to-end workflows by automating repetitive, rule-based tasks like data entry, file handling, and report generation.",
+              },
+              {
+                title: "Analytics & Reporting",
+                img: analyticsImg,
+                desc: "RPA Analytics and Reporting tools, such as UiPath Insights and Automation Anywhere Bot Insight, turn robot logs into actionable, visual data. They track performance metrics, ROI, and process efficiency in real-time, allowing businesses to monitor bot efficiency, ensure compliance, and make data-driven decisions on process automation.",
+              },
+              {
+                title: "Maintenance & Support",
+                img: supportImg,
+                desc: "RPA Maintenance & Support ensures robotic process automation (RPA) systems run efficiently, safely, and without interruption through continuous monitoring, troubleshooting, and bot adjustments. Services include 24-7 incident management, security updates, and performance tuning to maximize ROI.",
+              },
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -213,20 +256,20 @@ const RPA = () => {
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-900 to-gray-900 text-center">
-        <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }}>
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+        >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Automate Your Business Today
           </h2>
@@ -243,7 +286,6 @@ const RPA = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };

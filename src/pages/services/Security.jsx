@@ -11,7 +11,7 @@ import {
 
 import { Link } from "react-router-dom";
 
-// Images (abhi same use kar lo, baad me change kar lena)
+// Images
 import heroImg from "../../assets/cybersecurity.png";
 import img1 from "../../assets/img2.jpg";
 import img2 from "../../assets/cybersecurity2.jpg";

@@ -1,4 +1,3 @@
-
 import React from "react";
 import realEstateHero from "../assets/service1.jpg";
 import re1 from "../assets/img1.jpg";
@@ -50,7 +49,7 @@ const realEstateServices = [
   },
 ];
 
-// Process Steps Data
+// Process Steps Data 
 const processSteps = [
   {
     step: "01",
@@ -111,7 +110,7 @@ const RealEstatePage = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-gray-50 ">
         <div className="max-w-6xl mx-auto px-4 mb-12 text-center">
           <h2 className="text-4xl font-bold text-gray-800 mb-4">
             Our Real Estate Capabilities
@@ -204,4 +203,3 @@ const RealEstatePage = () => {
 };
 
 export default RealEstatePage;
-

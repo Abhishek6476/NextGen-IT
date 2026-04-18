@@ -36,7 +36,6 @@ const technologies = [
 const NetworkSecurity = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -62,7 +61,6 @@ const NetworkSecurity = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -72,11 +70,17 @@ const NetworkSecurity = () => {
             </h2>
 
             <p className="text-gray-300 mb-4">
-             Professional network security refers to the specialized field of protecting an organisation's digital infrastructure, including its hardware, software, and data, from unauthorized access and cyber threats. Professionals in this domain use a combination of strategic policies, advanced technologies, and defensive tools to maintain the integrity and availability of network assets.
+              Professional network security refers to the specialized field of
+              protecting an organisation's digital infrastructure, including its
+              hardware, software, and data, from unauthorized access and cyber
+              threats. Professionals in this domain use a combination of
+              strategic policies, advanced technologies, and defensive tools to
+              maintain the integrity and availability of network assets.
             </p>
 
             <p className="text-gray-400">
-              Be it a small business or an enterprise – we provide complete protection.
+              Be it a small business or an enterprise – we provide complete
+              protection.
             </p>
           </motion.div>
 
@@ -92,7 +96,6 @@ const NetworkSecurity = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             className="rounded-2xl"
@@ -100,7 +103,10 @@ const NetworkSecurity = () => {
             whileInView={{ opacity: 1, x: 0 }}
           />
 
-          <motion.div initial={{ opacity: 0, x: 60 }} whileInView={{ opacity: 1, x: 0 }}>
+          <motion.div
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+          >
             <h2 className="text-3xl font-bold text-white mb-4">
               Why Choose Us?
             </h2>
@@ -124,14 +130,37 @@ const NetworkSecurity = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Assessment", icon: <FaSearch />, desc: "We analyze your network vulnerabilities." },
-            { title: "Planning", icon: <FaUserShield />, desc: "We design a custom security strategy." },
-            { title: "Implementation", icon: <FaServer />, desc: "We deploy security systems." },
-            { title: "Testing", icon: <FaBug />, desc: "We test against real threats." },
-            { title: "Monitoring", icon: <FaLock />, desc: "We monitor network 24/7." },
-            { title: "Updates", icon: <FaRocket />, desc: "We keep systems updated." },
+            {
+              title: "Assessment",
+              icon: <FaSearch />,
+              desc: "We analyze your network vulnerabilities.",
+            },
+            {
+              title: "Planning",
+              icon: <FaUserShield />,
+              desc: "We design a custom security strategy.",
+            },
+            {
+              title: "Implementation",
+              icon: <FaServer />,
+              desc: "We deploy security systems.",
+            },
+            {
+              title: "Testing",
+              icon: <FaBug />,
+              desc: "We test against real threats.",
+            },
+            {
+              title: "Monitoring",
+              icon: <FaLock />,
+              desc: "We monitor network 24/7.",
+            },
+            {
+              title: "Updates",
+              icon: <FaRocket />,
+              desc: "We keep systems updated.",
+            },
           ].map((item, i) => (
             <motion.div
               key={i}
@@ -145,13 +174,9 @@ const NetworkSecurity = () => {
                 {item.icon}
               </div>
 
-              <h3 className="text-white font-semibold mb-2">
-                {item.title}
-              </h3>
+              <h3 className="text-white font-semibold mb-2">{item.title}</h3>
 
-              <p className="text-gray-400 text-sm">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm">{item.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -160,15 +185,12 @@ const NetworkSecurity = () => {
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
             <h4 className="text-blue-400 uppercase tracking-widest mb-3">
               Technologies
             </h4>
 
-            <h2 className="text-3xl md:text-4xl font-bold">
-              Security Stack
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold">Security Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
@@ -178,9 +200,7 @@ const NetworkSecurity = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -191,20 +211,42 @@ const NetworkSecurity = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             Network Security Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "Firewall Setup", img: firewallImg, desc: "Setting up a network firewall involves securing the device, defining network segments (zones like DMZ/LAN), establishing strict inbound/outbound rules based on least privilege, and enabling logging to monitor traffic. Key steps include changing default admin passwords, updating firmware, configuring NAT, and implementing deny all as the default rule." },
-              { title: "VPN Security", img: vpnImg, desc: "A Virtual Private Network (VPN) enhances network security by creating an encrypted, secure tunnel over public internet infrastructure, protecting data from snooping and masking IP addresses. Essential security features include strong encryption (e.g., AES-256), secure protocols (e.g., WireGuard, OpenVPN), and strict no-log policies. It is crucial for protecting remote work and public Wi-Fi usage." },
-              { title: "Cloud Security", img: cloudSecurityImg, desc: "Cloud network security involves technologies, policies, and controls—such as firewalls, encryption, and micro-segmentation—that protect cloud-based applications, data, and infrastructure from unauthorized access, breaches, and DDoS attacks." },
-              { title: "Penetration Testing", img: penetrationImg, desc: "Penetration testing (pen testing) in network security is a proactive, authorized simulation of cyberattacks to identify and exploit vulnerabilities in systems, networks, and applications. By mimicking real-world adversaries, testers uncover security gaps, ensuring data confidentiality and integrity. It involves systematic reconnaissance, exploitation, and reporting to strengthen defenses before breaches occur. " },
-              { title: "Security Monitoring", img: monitoringImg, desc: "Network Security Monitoring (NSM) is the continuous, systematic collection and analysis of network traffic and logs to detect, investigate, and respond to security threats that bypass preventative defenses. It focuses on identifying malicious behavior, lateral movement, and data exfiltration, providing visibility crucial for incident response and reducing the risk of data breaches. " },
-              { title: "Maintenance & Support", img: supportImg, desc: "Network security maintenance and support involves the ongoing, proactive management of IT infrastructure to protect against cyber threats and ensure optimal performance. Key activities include patching systems, monitoring for threats, managing firewalls (VPNs), and ensuring compliance. Essential 24/7 support ensures immediate incident response, maintaining data integrity and reducing downtime." },
+              {
+                title: "Firewall Setup",
+                img: firewallImg,
+                desc: "Setting up a network firewall involves securing the device, defining network segments (zones like DMZ/LAN), establishing strict inbound/outbound rules based on least privilege, and enabling logging to monitor traffic. Key steps include changing default admin passwords, updating firmware, configuring NAT, and implementing deny all as the default rule.",
+              },
+              {
+                title: "VPN Security",
+                img: vpnImg,
+                desc: "A Virtual Private Network (VPN) enhances network security by creating an encrypted, secure tunnel over public internet infrastructure, protecting data from snooping and masking IP addresses. Essential security features include strong encryption (e.g., AES-256), secure protocols (e.g., WireGuard, OpenVPN), and strict no-log policies. It is crucial for protecting remote work and public Wi-Fi usage.",
+              },
+              {
+                title: "Cloud Security",
+                img: cloudSecurityImg,
+                desc: "Cloud network security involves technologies, policies, and controls—such as firewalls, encryption, and micro-segmentation—that protect cloud-based applications, data, and infrastructure from unauthorized access, breaches, and DDoS attacks.",
+              },
+              {
+                title: "Penetration Testing",
+                img: penetrationImg,
+                desc: "Penetration testing (pen testing) in network security is a proactive, authorized simulation of cyberattacks to identify and exploit vulnerabilities in systems, networks, and applications. By mimicking real-world adversaries, testers uncover security gaps, ensuring data confidentiality and integrity. It involves systematic reconnaissance, exploitation, and reporting to strengthen defenses before breaches occur. ",
+              },
+              {
+                title: "Security Monitoring",
+                img: monitoringImg,
+                desc: "Network Security Monitoring (NSM) is the continuous, systematic collection and analysis of network traffic and logs to detect, investigate, and respond to security threats that bypass preventative defenses. It focuses on identifying malicious behavior, lateral movement, and data exfiltration, providing visibility crucial for incident response and reducing the risk of data breaches. ",
+              },
+              {
+                title: "Maintenance & Support",
+                img: supportImg,
+                desc: "Network security maintenance and support involves the ongoing, proactive management of IT infrastructure to protect against cyber threats and ensure optimal performance. Key activities include patching systems, monitoring for threats, managing firewalls (VPNs), and ensuring compliance. Essential 24/7 support ensures immediate incident response, maintaining data integrity and reducing downtime.",
+              },
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -218,20 +260,20 @@ const NetworkSecurity = () => {
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-900 to-gray-900 text-center">
-        <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }}>
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+        >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Secure Your Business Today
           </h2>
@@ -248,7 +290,6 @@ const NetworkSecurity = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };

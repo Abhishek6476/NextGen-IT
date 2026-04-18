@@ -26,7 +26,7 @@ import databaseImg from "../../../assets/aws6.jpg";
 import maintenanceImg from "../../../assets/aws7.jpg";
 
 const technologies = [
- { icon: <FaAws />, name: "AWS" },
+  { icon: <FaAws />, name: "AWS" },
   { icon: <FaServer />, name: "EC2" },
   { icon: <FaDatabase />, name: "RDS" },
   { icon: <FaCloud />, name: "S3" },
@@ -36,7 +36,6 @@ const technologies = [
 const AWS = () => {
   return (
     <div className="w-full">
-
       {/* HERO */}
       <section
         className="relative h-[60vh] flex items-center justify-center bg-cover bg-center"
@@ -54,7 +53,8 @@ const AWS = () => {
             AWS Cloud Services
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Scalable, secure and high-performance cloud solutions powered by AWS.
+            Scalable, secure and high-performance cloud solutions powered by
+            AWS.
           </p>
         </motion.div>
       </section>
@@ -62,7 +62,6 @@ const AWS = () => {
       {/* INTRO */}
       <section className="py-20 bg-gray-900">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -72,11 +71,17 @@ const AWS = () => {
               AWS Cloud Expertise
             </h2>
             <p className="text-gray-300 mb-4">
-              AWS Cloud expertise is a set of skills and technical knowledge used to design, deploy, and manage applications and infrastructure on the Amazon Web Services (AWS) platform. This expertise is typically categorized by professional roles—such as Solutions Architect, Developer, or SysOps Administrator—and validated through industry-recognized certifications.
+              AWS Cloud expertise is a set of skills and technical knowledge
+              used to design, deploy, and manage applications and infrastructure
+              on the Amazon Web Services (AWS) platform. This expertise is
+              typically categorized by professional roles—such as Solutions
+              Architect, Developer, or SysOps Administrator—and validated
+              through industry-recognized certifications.
             </p>
 
             <p className="text-gray-400">
-              From startups to enterprises — we design, deploy, and manage complete cloud solutions.
+              From startups to enterprises — we design, deploy, and manage
+              complete cloud solutions.
             </p>
           </motion.div>
 
@@ -94,7 +99,6 @@ const AWS = () => {
       {/* WHY */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-
           <motion.img
             src={img2}
             alt="Why AWS"
@@ -132,14 +136,37 @@ const AWS = () => {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
-
           {[
-            { title: "Consultation", icon: <FaCloud />, desc: "Understand your cloud requirements." },
-            { title: "Architecture Design", icon: <FaServer />, desc: "Design scalable cloud infrastructure." },
-            { title: "Deployment", icon: <FaRocket />, desc: "Deploy services securely on AWS." },
-            { title: "Security Setup", icon: <FaLock />, desc: "Implement advanced security practices." },
-            { title: "Monitoring", icon: <FaSyncAlt />, desc: "Monitor and optimize performance." },
-            { title: "Maintenance", icon: <FaDatabase />, desc: "Ensure uptime and regular updates." },
+            {
+              title: "Consultation",
+              icon: <FaCloud />,
+              desc: "Understand your cloud requirements.",
+            },
+            {
+              title: "Architecture Design",
+              icon: <FaServer />,
+              desc: "Design scalable cloud infrastructure.",
+            },
+            {
+              title: "Deployment",
+              icon: <FaRocket />,
+              desc: "Deploy services securely on AWS.",
+            },
+            {
+              title: "Security Setup",
+              icon: <FaLock />,
+              desc: "Implement advanced security practices.",
+            },
+            {
+              title: "Monitoring",
+              icon: <FaSyncAlt />,
+              desc: "Monitor and optimize performance.",
+            },
+            {
+              title: "Maintenance",
+              icon: <FaDatabase />,
+              desc: "Ensure uptime and regular updates.",
+            },
           ].map((item, i) => (
             <motion.div
               key={i}
@@ -154,13 +181,9 @@ const AWS = () => {
                 {item.icon}
               </div>
 
-              <h3 className="text-white font-semibold mb-2">
-                {item.title}
-              </h3>
+              <h3 className="text-white font-semibold mb-2">{item.title}</h3>
 
-              <p className="text-gray-400 text-sm">
-                {item.desc}
-              </p>
+              <p className="text-gray-400 text-sm">{item.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -169,14 +192,9 @@ const AWS = () => {
       {/* TECHNOLOGIES */}
       <section className="py-20 bg-gray-900 border-t border-white/10 text-white">
         <div className="max-w-7xl mx-auto px-6">
-
           <div className="text-center mb-14">
-            <h4 className="text-blue-400 uppercase mb-3">
-              Technologies
-            </h4>
-            <h2 className="text-3xl md:text-4xl font-bold">
-              AWS Stack
-            </h2>
+            <h4 className="text-blue-400 uppercase mb-3">Technologies</h4>
+            <h2 className="text-3xl md:text-4xl font-bold">AWS Stack</h2>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -186,9 +204,7 @@ const AWS = () => {
                 whileHover={{ y: -10 }}
                 className="bg-white/10 border border-white/10 rounded-xl p-6 flex flex-col items-center"
               >
-                <div className="text-4xl text-blue-400 mb-3">
-                  {tech.icon}
-                </div>
+                <div className="text-4xl text-blue-400 mb-3">{tech.icon}</div>
                 <p className="text-gray-300 text-sm">{tech.name}</p>
               </motion.div>
             ))}
@@ -199,40 +215,63 @@ const AWS = () => {
       {/* SERVICES */}
       <section className="py-20 bg-gray-900 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-
           <h2 className="text-3xl font-bold text-center text-white mb-12">
             AWS Services
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
-
             {[
-              { title: "Cloud Infrastructure", img: cloudImg, desc: "AWS Cloud Infrastructure is a secure, global network of hardware and software resources that allows users to access over 200 fully featured services on demand. Instead of maintaining physical data centers, you rent computing power, storage, and databases via the internet." },
-              { title: "Cloud Migration", img: migrationImg, desc: "AWS Cloud Migration is the process of moving data, applications, and other business elements from an on-premises data centre or another cloud provider to the Amazon Web Services (AWS) platform." },
-              { title: "Security & Compliance", img: securityImg, desc: "AWS Security and Compliance is built on the Shared Responsibility Model, where AWS is responsible for the security of the cloud (global infrastructure, hardware, and networking), while the customer is responsible for security in the cloud (data, applications, and configurations)." },
-              { title: "DevOps Solutions", img: devopsImg, desc: "AWS provides a comprehensive suite of fully managed, programmable services that automate and streamline DevOps practices across the entire application lifecycle. These services cover key areas such as continuous integration/continuous delivery (CI/CD)." },
-              { title: "Database Management", img: databaseImg, desc: "AWS offers a comprehensive suite of fully managed database services designed to handle virtually any workload, from traditional relational data to high-speed NoSQL and purpose-built models like graph or time-series. These services automate undifferentiated heavy lifting such as hardware provisioning, software patching, backups, and scaling. " },
-              { title: "Support & Maintenance", img: maintenanceImg, desc: "AWS Support and Maintenance refers to the tiered service plans and automated tools provided by Amazon Web Services to help you manage, secure, and optimize your cloud infrastructure.." },
+              {
+                title: "Cloud Infrastructure",
+                img: cloudImg,
+                desc: "AWS Cloud Infrastructure is a secure, global network of hardware and software resources that allows users to access over 200 fully featured services on demand. Instead of maintaining physical data centers, you rent computing power, storage, and databases via the internet.",
+              },
+              {
+                title: "Cloud Migration",
+                img: migrationImg,
+                desc: "AWS Cloud Migration is the process of moving data, applications, and other business elements from an on-premises data centre or another cloud provider to the Amazon Web Services (AWS) platform.",
+              },
+              {
+                title: "Security & Compliance",
+                img: securityImg,
+                desc: "AWS Security and Compliance is built on the Shared Responsibility Model, where AWS is responsible for the security of the cloud (global infrastructure, hardware, and networking), while the customer is responsible for security in the cloud (data, applications, and configurations).",
+              },
+              {
+                title: "DevOps Solutions",
+                img: devopsImg,
+                desc: "AWS provides a comprehensive suite of fully managed, programmable services that automate and streamline DevOps practices across the entire application lifecycle. These services cover key areas such as continuous integration/continuous delivery (CI/CD).",
+              },
+              {
+                title: "Database Management",
+                img: databaseImg,
+                desc: "AWS offers a comprehensive suite of fully managed database services designed to handle virtually any workload, from traditional relational data to high-speed NoSQL and purpose-built models like graph or time-series. These services automate undifferentiated heavy lifting such as hardware provisioning, software patching, backups, and scaling. ",
+              },
+              {
+                title: "Support & Maintenance",
+                img: maintenanceImg,
+                desc: "AWS Support and Maintenance refers to the tiered service plans and automated tools provided by Amazon Web Services to help you manage, secure, and optimize your cloud infrastructure..",
+              },
             ].map((item, i) => (
               <motion.div
                 key={i}
                 whileHover={{ y: -10 }}
                 className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden"
               >
-                <img src={item.img} alt={item.title} className="w-full h-52 object-cover" />
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="w-full h-52 object-cover"
+                />
 
                 <div className="p-5">
                   <h3 className="text-white font-semibold mb-2">
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-400 text-sm">
-                    {item.desc}
-                  </p>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
-
           </div>
         </div>
       </section>
@@ -248,7 +287,8 @@ const AWS = () => {
           </h2>
 
           <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-            Let’s build a scalable and secure cloud infrastructure for your business.
+            Let’s build a scalable and secure cloud infrastructure for your
+            business.
           </p>
 
           <Link
@@ -259,7 +299,6 @@ const AWS = () => {
           </Link>
         </motion.div>
       </section>
-
     </div>
   );
 };
